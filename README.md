@@ -47,3 +47,12 @@ Open project7.pkt in Cisco Packet Tracer (v8.0 or newer).
 Wait for all link lights to turn green (or click Fast Forward Time).
 
 Open Desktop → Command Prompt or Web Browser on Laptop2 (Staff) and Laptop1 (Guest) to test ping and HTTP access (http://192.168.30.10 and http://192.168.30.20).
+
+## Repository Files
+
+- **[`project7.pkt`](project7.pkt)** — Complete Cisco Packet Tracer simulation topology with pre-configured switch, router, access points, servers, and wireless clients.
+- **[`Segmented_Network_guest_and_staff.pdf`](Segmented_Network_guest_and_staff.pdf)** — Full technical project report including CLI configurations, topology diagrams, screenshots, and the 11-point verification test matrix.
+
+> **How to Download the PDF Report & `.pkt` File:**  
+> 1. Click **[`Segmented_Network_guest_and_staff.pdf`](Segmented_Network_guest_and_staff.pdf)** (or **[`project7.pkt`](project7.pkt)**) above.  
+> 2. On the file page, click the **Download raw file** icon (`↓`) in the top-right toolbar (or click **Raw**) to save the file directly to your device.
